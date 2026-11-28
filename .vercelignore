@@ -6,7 +6,8 @@ provenance/
 scripts/
 tests/
 data/source/
-data/external/raw/
+data/external/*
+!data/external/target_tissue_summary.csv
 spatial_matrix.csv
 results/compound_activity/galectin3_*
 results/spatial/*.csv

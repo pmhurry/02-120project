@@ -29,3 +29,14 @@ The [submission inventory](../SUBMISSION.md) and journal links were checked.
 The official Canvas entry point required a CMU sign-in. Confirming the course
 instructions and accepted video host, including any student-narration
 requirement, remains pending.
+
+## November 28 · Vercel publication
+
+The public [project guide](https://spatial-target-evidence.vercel.app/?view=guide#checkpoint-four)
+now embeds the video and links the full evidence report and narration. The
+production bundle excludes offline-only external snapshots. The runtime tissue
+summary, ranking, and reviewed maps still ship with the app. A clean frontend
+build and all 30 Python tests passed. Unauthenticated requests verified the
+report, narration, video byte ranges, existing prediction and evidence
+downloads, and a reviewed expression map. A fresh Chrome session rendered the
+guide and its video and document links.

@@ -13,7 +13,9 @@ ranked hypotheses for experimental follow-up.
 The Checkpoint 4 materials are the [final evidence review](FINAL_EVIDENCE.md),
 [narrated demonstration](results/checkpoint4_demo.mp4),
 [narration transcript](DEMO_NARRATION.md), and
-[submission link inventory](SUBMISSION.md).
+[submission link inventory](SUBMISSION.md). The
+[Vercel project guide](https://spatial-target-evidence.vercel.app/?view=guide#checkpoint-four)
+collects the report, video, and narration.
 
 ## Checkpoint 3 · November 20, 2026
 
@@ -29,7 +31,7 @@ packaged expression maps and compound evidence.
 
 ### Install and run locally
 
-Use Python 3.11+ and Node.js with npm. The application uses the checked exports.
+Use Python 3.11+ and Node.js 20+ with npm. The application uses the checked exports.
 
 ```sh
 python3 -m venv .venv

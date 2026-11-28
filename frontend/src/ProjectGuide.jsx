@@ -7,10 +7,22 @@ export default function ProjectGuide() {
       <h1>Project guide</h1>
       <p>We use mouse spatial transcriptomics after acetaminophen-induced liver injury to prioritize human gene targets for follow-up. The site lets you trace each rank back to the mouse data and published evidence.</p>
       <a className="guide-action" href="/">Explore ranked targets</a>
-      <p><a href="/assets/checkpoint4_demo.mp4">Watch the narrated demonstration</a>
-        {' · '}<a href={file('DEMO_NARRATION.md')}>Read the narration</a>
-        {' · '}<a href={file('FINAL_EVIDENCE.md')}>Read the final evidence review</a></p>
     </header>
+
+    <section className="card guide-section" aria-labelledby="checkpoint-four">
+      <h2 id="checkpoint-four">Checkpoint 4 findings and demonstration</h2>
+      <p>The review covers CD74, LGALS3, and CTSS, compares the complete ranking with the spatial-only screen, and proposes a TD139 experiment that measures both early injury and later recovery.</p>
+      <p>The frozen galectin-3 model achieved 0.482 pIC50 RMSE versus 0.697 for the training mean on 48 held-out compounds. The model covers one assay, and the shortlist draws on published experiments.</p>
+      <p>The offline rebuild reproduced the ranking and all 18 expression maps. The frozen evaluation reproduced its saved outputs, and all 30 Python tests passed.</p>
+      <video className="checkpoint-video" controls preload="metadata"
+        aria-label="Three-minute Checkpoint 4 demonstration with synthesized narration"
+        src="/assets/checkpoint4_demo.mp4"/>
+      <div className="source-links">
+        <a href="/assets/checkpoint4_evidence.html">Read the complete evidence review</a>
+        <a href="/assets/checkpoint4_narration.html">Read the narration</a>
+        <a href="/assets/checkpoint4_demo.mp4" download>Download the demonstration</a>
+      </div>
+    </section>
 
     <section className="card guide-section" aria-labelledby="development">
       <h2 id="development">How the project developed</h2>
