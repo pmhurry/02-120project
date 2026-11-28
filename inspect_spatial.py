@@ -77,7 +77,8 @@ def main():
                     source_sha256={name: hashlib.sha256((root / name).read_bytes()).hexdigest()
                                    for name in ('Visium_Meta_data.txt', 'spatial_evidence.py', 'inspect_spatial.py')},
                     output_sha256={p.name: hashlib.sha256(p.read_bytes()).hexdigest()
-                                   for p in sorted(args.output.iterdir()) if p.suffix != '.json'})
+                                   for p in sorted(args.output.iterdir())
+                                   if p.is_file() and p.suffix != '.json'})
     (args.output / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
     for row in qc:
         print(row)

@@ -23,33 +23,40 @@ the limitation and retain experimental evidence review as the shortlist basis.
 
 ## Session 1 — November 22: Findings and reproducibility
 
-- [ ] Resolve correctness/usability issues without adding major features.
-- [ ] Review the three initial top-gene profiles and their compounds; expand toward five genes only if evidence and time permit. Retain missing-compound and unresolved cases in the report.
-- [ ] For each candidate, state spatial observations, replicate agreement, tractability, tissue context, reported liabilities, and unresolved intervention direction.
-- [ ] Review functional evidence and contradictions with citations; explain a concrete experiment to test the hypothesis.
-- [ ] Audit each target's "blocking may help", "activation may help", "mixed/context-dependent", or "unknown" label against the cited experiments. Explain potential damage-versus-repair roles and whether evidence matches the injury stage and liver model; preserve uncertainty rather than forcing a harmful/helpful classification.
-- [ ] For each shortlisted compound, explain what it affects, what published experiments show, whether the desired action is supported, and what remains unknown. Separate measured observations from predictions.
-- [ ] Compare compounds using the documented evidence categories; avoid comparing raw activity numbers across incompatible experiments or treating approval for another condition as evidence of benefit here.
-- [ ] Propose a follow-up experiment for the strongest supported gene–compound pair: relevant liver model, compound dose range and duration, untreated/solvent control, injury-related outcome, and cell-survival measurement. If no pair is adequately supported, explain what evidence is needed first.
-- [ ] Include early injury and later recovery measurements in the proposed experiment so reduced damage can be distinguished from delayed healing; specify liver-function or repair outcomes where appropriate. Account for effects on other proteins before attributing a compound's result to the selected gene.
-- [ ] State that reviewing only top genes cannot show that the ranking outperforms other selection methods. If feasible, review one or two lower-ranked genes with the same rules as an illustrative comparison, without claiming statistical validation.
-- [ ] Report ranking sensitivity and compare with the spatial-only screen, including coverage and knowledge bias.
-- [ ] Distinguish hypotheses from causal, clinical efficacy, or toxicity claims; collagen-label agreement is not independent validation.
-- [ ] Test clean setup/offline rebuild using README, checksums, and exported configuration; verify hosted results agree.
-- [ ] Reproduce the frozen model's test predictions and baseline comparison without selecting new settings from test results. Report RMSE, MAE, and R² against the training-mean baseline on the same test compounds, sample sizes, Murcko scaffold split rules, fingerprint radius/size, exclusions, and limitations; distinguish target-activity prediction from liver-injury outcomes.
-- [ ] Decide whether held-out performance and chemical coverage meet the screening criteria documented before final evaluation. A dataset passing feasibility checks is insufficient on its own. If performance is weak or data inadequate, document the result and leave virtual screening unperformed.
+- [x] Resolve correctness/usability issues without adding major features.
+- [x] Review the three initial top-gene profiles and their compounds; expand toward five genes only if evidence and time permit. Retain missing-compound and unresolved cases in the report.
+- [x] For each candidate, state spatial observations, replicate agreement, tractability, tissue context, reported liabilities, and unresolved intervention direction.
+- [x] Review functional evidence and contradictions with citations; explain a concrete experiment to test the hypothesis.
+- [x] Audit each target's "blocking may help", "activation may help", "mixed/context-dependent", or "unknown" label against the cited experiments. Explain potential damage-versus-repair roles and whether evidence matches the injury stage and liver model; preserve uncertainty rather than forcing a harmful/helpful classification.
+- [x] For each shortlisted compound, explain what it affects, what published experiments show, whether the desired action is supported, and what remains unknown. Separate measured observations from predictions.
+- [x] Compare compounds using the documented evidence categories; avoid comparing raw activity numbers across incompatible experiments or treating approval for another condition as evidence of benefit here.
+- [x] Propose a follow-up experiment for the strongest supported gene–compound pair: relevant liver model, compound dose range and duration, untreated/solvent control, injury-related outcome, and cell-survival measurement. If no pair is adequately supported, explain what evidence is needed first.
+- [x] Include early injury and later recovery measurements in the proposed experiment so reduced damage can be distinguished from delayed healing; specify liver-function or repair outcomes where appropriate. Account for effects on other proteins before attributing a compound's result to the selected gene.
+- [x] State that reviewing only top genes cannot show that the ranking outperforms other selection methods. If feasible, review one or two lower-ranked genes with the same rules as an illustrative comparison, without claiming statistical validation.
+- [x] Report ranking sensitivity and compare with the spatial-only screen, including coverage and knowledge bias.
+- [x] Distinguish hypotheses from causal, clinical efficacy, or toxicity claims; collagen-label agreement is not independent validation.
+- [x] Test clean setup/offline rebuild using README, checksums, and exported configuration; verify hosted results agree.
+- [x] Reproduce the frozen model's test predictions and baseline comparison without selecting new settings from test results. Report RMSE, MAE, and R² against the training-mean baseline on the same test compounds, sample sizes, Murcko scaffold split rules, fingerprint radius/size, exclusions, and limitations; distinguish target-activity prediction from liver-injury outcomes.
+- [x] Decide whether held-out performance and chemical coverage meet the screening criteria documented before final evaluation. A dataset passing feasibility checks is insufficient on its own. If performance is weak or data inadequate, document the result and leave virtual screening unperformed.
 - [ ] If justified, choose a small versioned virtual library of untested or unsynthesized candidates with traceable identifiers, structures, provenance, and any known activity records. Remove training/evaluation compounds and standardize structures with the same RDKit policy used for modeling.
 - [ ] Score the eligible library with the frozen Morgan-fingerprint/Random Forest pipeline, rank by predicted pActivity, and record filtering rules and all exclusion counts. Do not tune the model using the desired shortlist.
 - [ ] Export a diverse candidate shortlist with predicted endpoint/scale, model version, nearest-training-compound Tanimoto similarity, scaffold, and experimental-evidence status. Flag unfamiliar chemistry; similarity is not a calibrated confidence interval. Avoid filling the shortlist with near-identical high scorers and keep predictions separate from measured activity.
-- [ ] Explain that candidates are hypotheses for experimental testing; predicted potency/affinity does not establish intervention direction, selectivity, synthesis feasibility, safety, or liver benefit. Retain published-evidence candidates even when screening is not supported.
+- [x] Explain that candidates are hypotheses for experimental testing; predicted potency/affinity does not establish intervention direction, selectivity, synthesis feasibility, safety, or liver benefit. Retain published-evidence candidates even when screening is not supported.
+
+See the [final evidence review](FINAL_EVIDENCE.md) for findings, sensitivity,
+and the screening decision. Library selection, scoring, and prediction-based
+shortlisting are conditional and did not apply.
 
 ## Session 2 — November 24: Demonstration and materials
 
-- [ ] Finalize narration: question, dataset, gene ranking, one gene–compound example, published experimental evidence, model predictions versus held-out measurements and baseline, proposed next experiment, sensitivity, and limitations. State any model feasibility failure plainly.
-- [ ] Record a narrated demonstration of at most five minutes and check duration, audio, and legibility.
+- [x] Finalize narration: question, dataset, gene ranking, one gene–compound example, published experimental evidence, model predictions versus held-out measurements and baseline, proposed next experiment, sensitivity, and limitations. State any model feasibility failure plainly.
+- [x] Record a narrated demonstration of at most five minutes and check duration, audio, and legibility.
 - [ ] Upload to a course-accepted location, verify access, and link from README and the app.
 - [ ] Assemble submission links using actual course requirements and review the required journals.
-- [ ] Keep historical logs intact; do not reconstruct missing work as if recorded contemporaneously.
+- [x] Keep historical logs intact; do not reconstruct missing work as if recorded contemporaneously.
+
+See the [prepared submission materials](SUBMISSION.md). Live Canvas requirements
+and the course-approved video destination are pending.
 
 Use November 25 for any recording retry rather than reserving essential video work
 for the deadline.

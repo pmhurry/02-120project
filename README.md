@@ -8,6 +8,13 @@ causality, treatment direction, drug efficacy, oral delivery, or clinical safety
 **Workflow:** spatial evidence → human mapping → tractability → safety review →
 ranked hypotheses for experimental follow-up.
 
+## Checkpoint 4 materials
+
+The Checkpoint 4 materials are the [final evidence review](FINAL_EVIDENCE.md),
+[narrated demonstration](results/checkpoint4_demo.mp4),
+[narration transcript](DEMO_NARRATION.md), and
+[submission link inventory](SUBMISSION.md).
+
 ## Checkpoint 3 · November 20, 2026
 
 Open the [deployed React explorer](https://spatial-target-evidence.vercel.app/),
@@ -54,7 +61,7 @@ locally, retrieve the six source archives according to
 
 To reproduce the saved evaluation without training, use Python 3.14.7 in a
 model environment with `requirements-model.txt` and `matplotlib==3.11.2`,
-then run `python scripts/evaluate_compound_activity.py`.
+then run `MPLBACKEND=Agg python scripts/evaluate_compound_activity.py`.
 The [checkpoint demo](journal/checkpoint3_session4_notes.md#demo-script) walks
 through LGALS3, TD139, and the limits of the single-assay activity model.
 
@@ -201,11 +208,13 @@ With the saved external snapshots and six source archives installed:
 python3 inspect_full_data.py
 python3 inspect_spatial.py
 python3 inspect_ranking.py
+python3 scripts/package_expression_maps.py
 python3 -m unittest discover -s tests -v
 .venv/bin/python scripts/check_app.py --expression
 ```
 
 Ranking rebuilds external derived tables offline. Rebuild ranking after spatial
-outputs change, then restart the app. Review reproduced all spatial table contents
+outputs change, then repackage the maps so their manifest refers to the rebuilt
+ranking. Restart the app after rebuilding. Review reproduced all spatial table contents
 and ranking outputs; all 30 tests and AppTest checks passed. Browser visual review
 is separate from automated checks.

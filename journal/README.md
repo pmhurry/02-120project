@@ -1,8 +1,9 @@
 # Build journal
 
-Session 17 (November 27) checked the Checkpoint 4 schedule and ran the local
-Python test suite ahead of final review. All 30 tests passed. See the
-[conversation copy](session17.txt), [readable export](readable/rollout-2026-11-27T21-49-13-01a2200e-89e4-7a90-820c-6e613e978900.md),
+Session 17 (November 27) covered the overdue Checkpoint 4 evidence review,
+rebuild verification, and demo preparation. See the
+[work notes](checkpoint4_catchup_notes.md), [conversation copy](session17.txt),
+[readable export](readable/rollout-2026-11-27T21-49-13-01a2200e-89e4-7a90-820c-6e613e978900.md),
 and [raw export](codex/rollout-2026-11-27T21-49-13-01a2200e-89e4-7a90-820c-6e613e978900.jsonl).
 
 Session 16 (November 20) covers Checkpoint 3 held-out evaluation, the prediction

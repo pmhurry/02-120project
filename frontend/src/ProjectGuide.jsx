@@ -7,6 +7,9 @@ export default function ProjectGuide() {
       <h1>Project guide</h1>
       <p>We use mouse spatial transcriptomics after acetaminophen-induced liver injury to prioritize human gene targets for follow-up. The site lets you trace each rank back to the mouse data and published evidence.</p>
       <a className="guide-action" href="/">Explore ranked targets</a>
+      <p><a href="/assets/checkpoint4_demo.mp4">Watch the narrated demonstration</a>
+        {' · '}<a href={file('DEMO_NARRATION.md')}>Read the narration</a>
+        {' · '}<a href={file('FINAL_EVIDENCE.md')}>Read the final evidence review</a></p>
     </header>
 
     <section className="card guide-section" aria-labelledby="development">
