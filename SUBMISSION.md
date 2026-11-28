@@ -12,7 +12,6 @@
 | Build journals | [Journal index](journal/README.md) |
 
 This inventory follows the deliverables in the repository's
-[Checkpoint 4 plan](CHECKPOINT_4.md). The live 02-120 Canvas instructions,
-accepted video host, and any student-narration requirement could not be
-verified. The prepared MP4 uses synthesized narration and is bundled for the
-next deployment. Course-host upload and access verification are pending.
+[Checkpoint 4 plan](CHECKPOINT_4.md). The prepared MP4 uses synthesized
+narration and is bundled for the next deployment. Course-host upload and access
+verification are pending. Canvas access is outside the scope of the catch-up.

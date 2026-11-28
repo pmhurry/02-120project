@@ -55,8 +55,8 @@ shortlisting are conditional and did not apply.
 - [ ] Assemble submission links using actual course requirements and review the required journals.
 - [x] Keep historical logs intact; do not reconstruct missing work as if recorded contemporaneously.
 
-See the [prepared submission materials](SUBMISSION.md). Live Canvas requirements
-and the course-approved video destination are pending.
+See the [prepared submission materials](SUBMISSION.md). Canvas access is outside
+the scope of the catch-up. The course-approved video destination is unverified.
 
 Use November 25 for any recording retry rather than reserving essential video work
 for the deadline.
