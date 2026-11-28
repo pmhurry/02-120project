@@ -136,3 +136,27 @@ The first deployment build exceeded Vercel’s function size limit. I found abou
 
 ASSISTANT:
 The updated guide is live. A fresh Chrome session rendered the video and both document links. I also verified video streaming and checked that the hosted report, model files, and data exports match the saved copies.
+
+---
+
+ASSISTANT:
+[Open the complete Checkpoint 4 deliverable on Vercel](https://spatial-target-evidence.vercel.app/?view=guide#checkpoint-four)
+
+The live guide includes the [3:07 narrated demo](https://spatial-target-evidence.vercel.app/assets/checkpoint4_demo.mp4), the [full evidence report](https://spatial-target-evidence.vercel.app/assets/checkpoint4_evidence.html), and the [narration transcript](https://spatial-target-evidence.vercel.app/assets/checkpoint4_narration.html). It also links to the model results, rankings, and compound downloads.
+
+I verified the live guide in a fresh Chrome session, checked video streaming and downloads, and pushed the source changes to GitHub in `b1d7d73`.
+
+---
+
+USER:
+Make a home page to the website with an infinite animation and beautiful transitions
+
+---
+
+ASSISTANT:
+I’ll build a new landing page for the Vercel site with a looping animation and smooth transitions, then verify that visitors can still reach the explorer, guide, and predictions.
+
+---
+
+ASSISTANT:
+The homepage passed desktop and mobile checks. The animation uses a real tissue map, loops continuously, and can be paused. I also verified reduced-motion behavior and navigation to the existing views. I’ll deploy it now.

@@ -6,7 +6,7 @@ export default function ProjectGuide() {
     <header className="guide-heading">
       <h1>Project guide</h1>
       <p>We use mouse spatial transcriptomics after acetaminophen-induced liver injury to prioritize human gene targets for follow-up. The site lets you trace each rank back to the mouse data and published evidence.</p>
-      <a className="guide-action" href="/">Explore ranked targets</a>
+      <a className="guide-action" href="/?view=explorer">Explore ranked targets</a>
     </header>
 
     <section className="card guide-section" aria-labelledby="checkpoint-four">
@@ -60,7 +60,7 @@ export default function ProjectGuide() {
     <section className="card guide-section" aria-labelledby="deliverables">
       <h2 id="deliverables">Deliverables</h2>
       <ul className="guide-deliverables">
-        <li><a href="/">Evidence explorer</a><span>Explore rankings, inspect target profiles, and export filtered results, spatial spots, and profile JSON.</span></li>
+        <li><a href="/?view=explorer">Evidence explorer</a><span>Explore rankings, inspect target profiles, and export filtered results, spatial spots, and profile JSON.</span></li>
         <li><a href="/exports/ranking">Default ranking CSV</a><span>Get component scores, rank, and mapping fields for every eligible target.</span></li>
         <li><a href="/exports/compounds">Compound evidence CSV</a><span>Get reviewed compounds, activity measurements, action direction, limitations, and source citations.</span></li>
         <li><a href={file('results/compound_activity/galectin3_dataset.csv')}>Galectin-3 dataset</a><span>Get measured activity values, compound structures, and the frozen split assignments.</span></li>

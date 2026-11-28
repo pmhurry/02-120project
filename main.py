@@ -122,7 +122,7 @@ def frontend_page():
 @app.api_route('/preview', methods=['GET', 'HEAD'])
 @app.api_route('/preview/', methods=['GET', 'HEAD'])
 def former_preview():
-    return RedirectResponse('/')
+    return RedirectResponse('/?view=explorer')
 
 
 @app.api_route('/streamlit', methods=['GET', 'HEAD'])

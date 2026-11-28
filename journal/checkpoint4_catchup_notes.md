@@ -40,3 +40,16 @@ build and all 30 Python tests passed. Unauthenticated requests verified the
 report, narration, video byte ranges, existing prediction and evidence
 downloads, and a reviewed expression map. A fresh Chrome session rendered the
 guide and its video and document links.
+
+## November 28 · Animated home page
+
+The [site root](https://spatial-target-evidence.vercel.app/) now shows a landing
+page with a looping scan over the 48-hour mouse 4 tissue annotations. Visitors
+can pause the animation, and reduced-motion preferences disable the scan and
+page transitions. The explorer has its own link, and the former preview URL
+redirects there.
+
+The frontend built successfully and all 30 unit tests passed. Chrome verified
+that the plot renders real data, the loop pauses and resumes, reduced motion is
+respected, the mobile layout fits, and the explorer, guide, and predictions still
+load. The checks passed locally and on the production Vercel alias.

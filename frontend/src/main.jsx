@@ -3,6 +3,7 @@ import {createRoot} from 'react-dom/client';
 import Papa from 'papaparse';
 import Predictions from './Predictions.jsx';
 import ProjectGuide from './ProjectGuide.jsx';
+import Home from './Home.jsx';
 import './style.css';
 
 const query = (values) => new URLSearchParams(values).toString();
@@ -264,20 +265,27 @@ function PredictionView() {
   return <Predictions report={data} error={error}/>;
 }
 
+function HomeView() {
+  const {data, error} = useEvidence('/exports/map?mouse=t_48h_m4&feature_id=ENSMUSG00000024610', true);
+  return <Home rows={data} error={error}/>;
+}
+
 function App() {
   const view = new URLSearchParams(window.location.search).get('view');
   const showGuide = view === 'guide';
   const showPredictions = view === 'predictions';
+  const showExplorer = view === 'explorer';
+  const showHome = !showGuide && !showPredictions && !showExplorer;
   return <>
-    <header className="topbar">
-      <a className="brand" href="/"><span className="mark" aria-hidden="true">✳</span><span>Spatial Target Evidence</span></a>
+    <header className="topbar" data-home={showHome}>
+      <a className="brand" href="/" aria-current={showHome ? 'page' : undefined}><span className="mark" aria-hidden="true">✳</span><span>Spatial Target Evidence</span></a>
       <nav className="top-links" aria-label="Main navigation">
-        <a href="/" aria-current={!showGuide && !showPredictions ? 'page' : undefined}>Explorer</a>
+        <a href="/?view=explorer" aria-current={showExplorer ? 'page' : undefined}>Explorer</a>
         <a href="/?view=guide" aria-current={showGuide ? 'page' : undefined}>Project guide</a>
         <a href="/?view=predictions" aria-current={showPredictions ? 'page' : undefined}>Predictions</a>
       </nav>
     </header>
-    {showGuide ? <ProjectGuide/> : showPredictions ? <PredictionView/> : <Explorer/>}
+    {showHome ? <HomeView/> : showGuide ? <ProjectGuide/> : showPredictions ? <PredictionView/> : <Explorer/>}
   </>;
 }
 

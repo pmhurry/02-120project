@@ -19,7 +19,8 @@ collects the report, video, and narration.
 
 ## Checkpoint 3 · November 20, 2026
 
-Open the [deployed React explorer](https://spatial-target-evidence.vercel.app/),
+Open the [home page](https://spatial-target-evidence.vercel.app/),
+[target explorer](https://spatial-target-evidence.vercel.app/?view=explorer),
 [project guide](https://spatial-target-evidence.vercel.app/?view=guide), or
 [galectin-3 predictions](https://spatial-target-evidence.vercel.app/?view=predictions).
 

@@ -2,7 +2,11 @@
 
 ## React app
 
-The [React app](https://spatial-target-evidence.vercel.app/) is the default.
+The [home page](https://spatial-target-evidence.vercel.app/) opens with an
+animated map of a sampled mouse liver. The loop can be paused and respects the
+browser's reduced-motion setting. The
+[target explorer](https://spatial-target-evidence.vercel.app/?view=explorer)
+opens the rankings and target profiles directly.
 The [Streamlit comparison](https://spatial-target-evidence.vercel.app/streamlit/)
 uses the same ranking and filter functions, profile JSON, and versioned spot
 and compound CSVs. React shows the target list, score
@@ -19,7 +23,7 @@ npm run build --prefix frontend
 .venv/bin/python -m uvicorn main:app --host 127.0.0.1 --port 8522
 ```
 
-Open `http://127.0.0.1:8522/`. The former `/preview` URL redirects to the main app.
+Open `http://127.0.0.1:8522/`. The former `/preview` URL redirects to the explorer.
 Vercel’s build command produces the same static frontend from the package lockfile.
 
 ## Run Streamlit locally
