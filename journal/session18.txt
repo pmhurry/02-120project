@@ -1,0 +1,17 @@
+Chat transcript — session18
+
+Source: journal/codex/rollout-2026-11-28T22-44-47-01a22567-c72d-7ba2-8d1f-f2d29ed1fd4a.jsonl
+Extracted from the native Codex session log. Includes recorded user and assistant messages available at export time; excludes IDE context, tools, internal reasoning, and system/developer instructions. This is not a native Claude Code export. See the source log for message timestamps.
+
+USER:
+Do today's tasks
+
+---
+
+ASSISTANT:
+I’ll check the project files and journal for today’s tasks, then work through what’s due.
+
+---
+
+ASSISTANT:
+The plan keeps November 28 free of essential work, and the journal records that the catch-up and deployment checks are complete. I’ll rerun the local checks and save this session.

@@ -53,3 +53,10 @@ The frontend built successfully and all 30 unit tests passed. Chrome verified
 that the plot renders real data, the loop pauses and resumes, reduced motion is
 respected, the mobile layout fits, and the explorer, guide, and predictions still
 load. The checks passed locally and on the production Vercel alias.
+
+## November 28 · Schedule check
+
+The checkpoint plan has no essential work scheduled for November 28. All 30
+Python tests passed on a fresh run. The frontend build could not be repeated in
+this session because npm was unavailable. Final review remains scheduled for
+November 30, and course-specific submission verification is still pending.

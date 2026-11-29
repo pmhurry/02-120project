@@ -160,3 +160,108 @@ I’ll build a new landing page for the Vercel site with a looping animation and
 
 ASSISTANT:
 The homepage passed desktop and mobile checks. The animation uses a real tissue map, loops continuously, and can be paused. I also verified reduced-motion behavior and navigation to the existing views. I’ll deploy it now.
+
+---
+
+ASSISTANT:
+[The new homepage is live on Vercel](https://spatial-target-evidence.vercel.app/).
+
+It features a continuous light sweep across a real mouse liver tissue map, smooth page transitions, and direct links to the explorer, demo, and model results. Visitors can pause the animation, and the site respects reduced-motion preferences.
+
+I verified the live site in Chrome at desktop and mobile widths. All 30 tests passed, and the source is on GitHub in `ba9c111`.
+
+---
+
+USER:
+Give me today's quiz
+
+---
+
+ASSISTANT:
+I’ll focus today’s quiz on the homepage visualization, the compound evidence, and how to explain the model results.
+
+---
+
+ASSISTANT:
+Let’s do one question at a time. I’ll give feedback after each answer.
+
+### Question 1
+
+A visitor watches the scan sweep across the new homepage map and says, “I can see the injury spreading across the liver.”
+
+How would you explain what the animation actually shows, what the two spot colors mean, and what data you’d need to test whether the injury spread over time?
+
+---
+
+USER:
+It actually shows gene expression in certain annotated regions
+
+You'd need info on the tissue itself, possibly image data, to see how the tissue progressed over time
+
+---
+
+ASSISTANT:
+I’ll record your answer in the session journal.
+
+---
+
+ASSISTANT:
+You’re right that tissue images could help test how injury changes over time. One correction: the homepage map shows **region annotations** for one mouse at 48 hours. Peach marks spots inside the annotated region, and lavender marks other spots. The light sweep is decorative. To test whether injury spread, you’d compare consistently scored tissue images across multiple mice at each time point.
+
+### Question 2
+
+TD139 binds purified human galectin-3. What would you measure in an acetaminophen-injured mouse to tell whether the drug **reached and engaged its target** and whether it **improved liver recovery**?
+
+---
+
+USER:
+To see if it reached and engaged, seeing galectin-3 expression over time would help (checking for inhibition)
+
+To see if it improved liver recovery, we'd have to compare scored tissue images
+
+---
+
+ASSISTANT:
+I’ll save your answer and continue with the model results.
+
+---
+
+ASSISTANT:
+Scored tissue images are a good start. Compare treated mice with a matched vehicle group and look at both early necrosis and later repair. A liver-function measure would help confirm that better-looking tissue also works better.
+
+For target engagement, measure **TD139 exposure in the liver** and whether it **binds or inhibits mouse galectin-3** there. Galectin-3 RNA could stay the same even if TD139 inhibits the protein. Since TD139 also binds galectin-1, checking galectin-1 activity would help interpret the result.
+
+### Question 3
+
+The frozen model had a test RMSE of **0.482 pIC50**, compared with **0.697** for the training-mean baseline. What does that tell you about the model, and why doesn’t it tell you whether a predicted compound would help the liver recover?
+
+---
+
+USER:
+The frozen model was better
+
+Remind me what pIC50 was again
+
+---
+
+ASSISTANT:
+I’ll save your answer in the journal.
+
+---
+
+ASSISTANT:
+Yes. The frozen model had lower prediction error than the baseline on the held-out compounds.
+
+**IC50** is the concentration needed to reduce the measured assay signal by 50%. **pIC50** expresses that concentration on a log scale. A **higher pIC50** means a **lower IC50**, so less compound was needed in that assay. For example, **100 nM is pIC50 7**, and **10 nM is pIC50 8**. Each point is a tenfold change.
+
+Back to the quiz: If the model predicts a high pIC50 for a compound, what would you still need to measure before saying it helps the liver recover?
+
+---
+
+USER:
+Functional liver recovery
+
+---
+
+ASSISTANT:
+I’ll log your answer and wrap up the quiz.

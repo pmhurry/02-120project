@@ -1,5 +1,11 @@
 # Build journal
 
+Session 18 (November 28) reviewed the Checkpoint 4 schedule and reran the
+local Python tests. See the [work notes](checkpoint4_catchup_notes.md),
+[conversation copy](session18.txt),
+[readable export](readable/rollout-2026-11-28T22-44-47-01a22567-c72d-7ba2-8d1f-f2d29ed1fd4a.md),
+and [raw export](codex/rollout-2026-11-28T22-44-47-01a22567-c72d-7ba2-8d1f-f2d29ed1fd4a.jsonl).
+
 Session 17 (November 27) covered the overdue Checkpoint 4 evidence review,
 rebuild verification, and demo preparation. See the
 [work notes](checkpoint4_catchup_notes.md), [conversation copy](session17.txt),
