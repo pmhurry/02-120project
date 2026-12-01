@@ -1,0 +1,22 @@
+Chat transcript — session19
+
+Source: journal/codex/rollout-2026-12-01T18-18-22-01a233e6-f002-7dd2-94c8-ce33e1cfd077.jsonl
+Extracted from the native Codex session log. Includes recorded user and assistant messages available at export time; excludes IDE context, tools, internal reasoning, and system/developer instructions. This is not a native Claude Code export. See the source log for message timestamps.
+
+USER:
+Ensure the project fits all the project description requirements. Give me a link to the final deliverable. Ensure all checklist tasks are complete. Update whatever is needed. Remind me the items that are due today
+
+---
+
+ASSISTANT:
+I’ll audit the project against the attached description, update the deliverable and checklist where needed, and verify what’s due today.
+
+---
+
+ASSISTANT:
+The PDF confirms that demo day, the final app, code, video, and journal checkpoint are today. It also requires narration in your own voice. The current video uses synthesized narration, so that item still needs your recording.
+
+---
+
+ASSISTANT:
+The public guide loaded in a fresh Chrome profile, and the hosted report, video draft, compound table, and prediction files match the local copies. The frontend build and all 30 Python tests passed. I’ve updated the checklist to show which items still depend on your recording or Canvas access.

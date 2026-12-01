@@ -1,5 +1,11 @@
 # Build journal
 
+Session 19 (December 1) audited the final project description and submission
+checklist. See the [work notes](final_submission_notes.md),
+[conversation copy](session19.txt), [readable export](readable/rollout-2026-12-01T18-18-22-01a233e6-f002-7dd2-94c8-ce33e1cfd077.md),
+and [raw export](codex/rollout-2026-12-01T18-18-22-01a233e6-f002-7dd2-94c8-ce33e1cfd077.jsonl). The conversation copy includes messages
+available at export time.
+
 Session 18 (November 28) reviewed the Checkpoint 4 schedule and reran the
 local Python tests. See the [work notes](checkpoint4_catchup_notes.md),
 [conversation copy](session18.txt),

@@ -10,7 +10,7 @@ training, subject to the checkpoint 3 data-feasibility gate.
 
 Three sessions of roughly 60–90 minutes on November 22, 24, and 30. November 23
 and 25 are movable catch-up slots. Keep November 26–29 free of essential work;
-December 1 is a submission buffer. Save journals and review/commit each session.
+December 1 is the final deadline and demo day. Save journals and review/commit each session.
 
 ## Conditional virtual screening
 
@@ -38,9 +38,9 @@ the limitation and retain experimental evidence review as the shortlist basis.
 - [x] Test clean setup/offline rebuild using README, checksums, and exported configuration; verify hosted results agree.
 - [x] Reproduce the frozen model's test predictions and baseline comparison without selecting new settings from test results. Report RMSE, MAE, and R² against the training-mean baseline on the same test compounds, sample sizes, Murcko scaffold split rules, fingerprint radius/size, exclusions, and limitations; distinguish target-activity prediction from liver-injury outcomes.
 - [x] Decide whether held-out performance and chemical coverage meet the screening criteria documented before final evaluation. A dataset passing feasibility checks is insufficient on its own. If performance is weak or data inadequate, document the result and leave virtual screening unperformed.
-- [ ] If justified, choose a small versioned virtual library of untested or unsynthesized candidates with traceable identifiers, structures, provenance, and any known activity records. Remove training/evaluation compounds and standardize structures with the same RDKit policy used for modeling.
-- [ ] Score the eligible library with the frozen Morgan-fingerprint/Random Forest pipeline, rank by predicted pActivity, and record filtering rules and all exclusion counts. Do not tune the model using the desired shortlist.
-- [ ] Export a diverse candidate shortlist with predicted endpoint/scale, model version, nearest-training-compound Tanimoto similarity, scaffold, and experimental-evidence status. Flag unfamiliar chemistry; similarity is not a calibrated confidence interval. Avoid filling the shortlist with near-identical high scorers and keep predictions separate from measured activity.
+- **Not applicable.** If justified, choose a small versioned virtual library of untested or unsynthesized candidates with traceable identifiers, structures, provenance, and any known activity records. Remove training/evaluation compounds and standardize structures with the same RDKit policy used for modeling.
+- **Not applicable.** Score the eligible library with the frozen Morgan-fingerprint/Random Forest pipeline, rank by predicted pActivity, and record filtering rules and all exclusion counts. Do not tune the model using the desired shortlist.
+- **Not applicable.** Export a diverse candidate shortlist with predicted endpoint/scale, model version, nearest-training-compound Tanimoto similarity, scaffold, and experimental-evidence status. Flag unfamiliar chemistry; similarity is not a calibrated confidence interval. Avoid filling the shortlist with near-identical high scorers and keep predictions separate from measured activity.
 - [x] Explain that candidates are hypotheses for experimental testing; predicted potency/affinity does not establish intervention direction, selectivity, synthesis feasibility, safety, or liver benefit. Retain published-evidence candidates even when screening is not supported.
 
 See the [final evidence review](FINAL_EVIDENCE.md) for findings, sensitivity,
@@ -50,32 +50,45 @@ shortlisting are conditional and did not apply.
 ## Session 2 — November 24: Demonstration and materials
 
 - [x] Finalize narration: question, dataset, gene ranking, one gene–compound example, published experimental evidence, model predictions versus held-out measurements and baseline, proposed next experiment, sensitivity, and limitations. State any model feasibility failure plainly.
-- [x] Record a narrated demonstration of at most five minutes and check duration, audio, and legibility.
-- [ ] Upload to a course-accepted location, verify access, and link from README and the app.
-- [ ] Assemble submission links using actual course requirements and review the required journals.
+- [x] Verify the 3:07 demonstration draft for duration, audio, and legibility.
+- [ ] Record the final demonstration in the student’s own voice and verify duration, audio, and playback.
+- [ ] Publish the student-narrated video, verify access from both the README and the app, and confirm any additional hosting instructions in Canvas.
+- [x] Assemble submission links against the project description and review the required journals.
 - [x] Keep historical logs intact; do not reconstruct missing work as if recorded contemporaneously.
 
-See the [prepared submission materials](SUBMISSION.md). Canvas access is outside
-the scope of the catch-up. The course-approved video destination is unverified.
+See the [submission materials and remaining requirements](SUBMISSION.md). The
+current public video is a draft with synthesized narration.
 
 Use November 25 for any recording retry rather than reserving essential video work
 for the deadline.
 
 ## Session 3 — November 30: Final review
 
-- [ ] Test the deployment, downloads, source links, and video in a fresh browser session.
-- [ ] Confirm repository, versioned model configuration, data manifests, citations, and known limitations are current.
-- [ ] Verify compound-table downloads, source links, action directions, measurement units, and evidence labels against the reviewed records.
-- [ ] Verify the model version, prediction downloads, measurement scale, training-similarity labels, and agreement between displayed and saved predictions; confirm reproducible setup includes the required chemistry/model dependencies.
+- [x] Verify the public guide in a fresh browser and compare the hosted report, video draft, and downloads with the local artifacts.
+- [x] Confirm repository, versioned model configuration, data manifests, citations, and known limitations are current.
+- [x] Verify the compound download, action directions, measurement units, and evidence labels against the reviewed records. Check citations against the original studies or their PubMed records where publisher requests are blocked.
+- [x] Verify the model version, prediction downloads, measurement scale, training-similarity labels, and agreement between displayed and saved predictions; confirm reproducible setup includes the required chemistry/model dependencies.
 - [ ] Verify code/docs are committed and pushed and the deployment uses the same reviewed version.
 - [ ] Practice explaining barcode alignment, normalization, mouse-level contrasts, mapping uncertainty, weights, and why missing safety data are not evidence of safety.
 - [ ] Practice explaining why high gene expression does not establish that blocking its protein helps, and why a compound shortlist is not a demonstrated treatment. Describe RL as a future way to choose experiments as results arrive.
-- [ ] Document the future RL feedback requirements: experimental outcomes, timing, controls, and an evaluation against fixed ranking and random selection. Explain why expression changes and literature labels alone cannot establish treatment benefit; do not claim an RL result without implementing and evaluating it on suitable data.
-- [ ] Prepare for demo day and the December 3 assessment; submit early if possible.
+- [x] Document the future RL feedback requirements: experimental outcomes, timing, controls, and an evaluation against fixed ranking and random selection. Explain why expression changes and literature labels alone cannot establish treatment benefit; do not claim an RL result without implementing and evaluating it on suitable data.
+- [x] Prepare the [demo script](DEMO_NARRATION.md) and [practice materials](journal/README.md) for demo day and the December 3 assessment.
 
-## December 1 — Submission buffer
+### Future sequential experiment selection
 
-- [ ] Fix submission blockers only and recheck affected outputs/links.
+A future reinforcement-learning study would need outcomes from defined
+target–compound experiments, including dose and time of administration,
+matched injured vehicle and uninjured controls, early injury and survival,
+and later liver function and repair. Evaluate experiment selection against
+fixed ranking and random selection under the same budget and outcome
+criteria, using independent evaluation data. Expression changes and
+literature labels alone cannot establish treatment benefit. This project
+reports no reinforcement-learning evaluation.
+
+## December 1 — Final deadline
+
+- [x] Audit the project description and recheck available deliverable links.
+- [ ] Replace the synthesized video draft with the student-narrated recording.
 - [ ] Submit all course-required materials and verify the submission receipt/status.
 
 **Done means:** the engine, auditable results, gene–compound evidence table,
