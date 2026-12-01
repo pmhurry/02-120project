@@ -11,7 +11,7 @@ ranked hypotheses for experimental follow-up.
 ## Checkpoint 4 materials
 
 The Checkpoint 4 materials are the [final evidence review](FINAL_EVIDENCE.md),
-[demonstration draft with synthesized narration](results/checkpoint4_demo.mp4),
+[silent demo preview](results/checkpoint4_demo.mp4),
 [narration transcript](DEMO_NARRATION.md), and
 [submission link inventory](SUBMISSION.md). The
 [Vercel project guide](https://spatial-target-evidence.vercel.app/?view=guide#checkpoint-four)

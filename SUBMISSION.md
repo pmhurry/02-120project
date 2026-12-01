@@ -21,7 +21,7 @@ Thursday, December 3. These dates come from the Fall 2026 project description.
 - **App and code.** The app opens without a sign-in or installation. The
   repository README describes what the app does, how to run it, and how to
   reproduce the held-out evaluation.
-- **Video pending.** The linked 3:07 draft uses synthesized narration. The
+- **Video pending.** The linked 2:05 preview is silent. The
   course requires a screen recording of at most five minutes narrated in the
   student's own voice, linked from both the README and the website. Use the
   narration script to record the demonstration. Replace

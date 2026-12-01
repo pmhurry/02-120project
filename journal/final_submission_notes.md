@@ -26,3 +26,9 @@ The 3:07 video is a draft with synthesized narration. The course requires the
 student’s own voice. Canvas instructions and the submission receipt require a
 CMU sign-in. The course description includes student participation in demo day,
 an earlier proposal and TA check-in, and the December 3 assessment.
+
+## Website demo preview
+
+The silent preview runs at 1.5× the original speed and lasts 2:05. The MP4
+contains one video stream and no audio. The existing video links point to
+the shortened preview. The course submission still requires student narration.

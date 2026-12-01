@@ -57,7 +57,7 @@ shortlisting are conditional and did not apply.
 - [x] Keep historical logs intact; do not reconstruct missing work as if recorded contemporaneously.
 
 See the [submission materials and remaining requirements](SUBMISSION.md). The
-current public video is a draft with synthesized narration.
+current public video is a silent preview.
 
 Use November 25 for any recording retry rather than reserving essential video work
 for the deadline.
@@ -88,7 +88,7 @@ reports no reinforcement-learning evaluation.
 ## December 1 — Final deadline
 
 - [x] Audit the project description and recheck available deliverable links.
-- [ ] Replace the synthesized video draft with the student-narrated recording.
+- [ ] Replace the silent demo preview with the student-narrated recording.
 - [ ] Submit all course-required materials and verify the submission receipt/status.
 
 **Done means:** the engine, auditable results, gene–compound evidence table,
