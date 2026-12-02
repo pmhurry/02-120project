@@ -20,7 +20,7 @@ threshold and library support leaving virtual screening unperformed.
 - Re-evaluation of the frozen model reproduced the saved JSON, predictions
   CSV, and SVG byte for byte. The deployed ranking and compound downloads and
   held-out JSON and CSV matched local HTTP responses.
-- The 3:07 [demonstration](../results/checkpoint4_demo.mp4) uses synthesized
+- The 3:07 [demonstration draft](https://github.com/pmhurry/02-120project/blob/b1d7d73/results/checkpoint4_demo.mp4) uses synthesized
   narration with a [written transcript](../DEMO_NARRATION.md). Its audio and
   video tracks decoded, and the local app served the MP4 with byte-range
   support. The README and project guide link to the video.

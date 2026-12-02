@@ -10,6 +10,8 @@ ranked hypotheses for experimental follow-up.
 
 ## Checkpoint 4 materials
 
+Open the [final project website](https://spatial-target-evidence.vercel.app/).
+
 The Checkpoint 4 materials are the [final evidence review](FINAL_EVIDENCE.md),
 [final narrated demonstration on Vimeo](https://vimeo.com/1251895021?share=copy&fl=sv&fe=ci),
 [demo script](DEMO_NARRATION.md), and
@@ -17,22 +19,9 @@ The Checkpoint 4 materials are the [final evidence review](FINAL_EVIDENCE.md),
 [Vercel project guide](https://spatial-target-evidence.vercel.app/?view=guide#checkpoint-four)
 links to the report, video, and demo script.
 
-## Checkpoint 3 · November 20, 2026
+## Install and run locally
 
-Open the [home page](https://spatial-target-evidence.vercel.app/),
-[target explorer](https://spatial-target-evidence.vercel.app/?view=explorer),
-[project guide](https://spatial-target-evidence.vercel.app/?view=guide), or
-[galectin-3 predictions](https://spatial-target-evidence.vercel.app/?view=predictions).
-
-The hepatic-fibrosis ranking screens 32,285 features from 17,370 spots across
-six mice, two per time point. Of those features, 4,789 pass mapping and 2,248
-enter the complete ranking. Ranks combine 48 h and 72 h spatial evidence.
-The 24 h annotation provides separate context. Three reviewed targets have
-packaged expression maps and compound evidence.
-
-### Install and run locally
-
-Use Python 3.11+ and Node.js 20+ with npm. The application uses the checked exports.
+Use Python 3.11+ and Node.js 20+ with npm. From the repository root, run the commands below. The app uses the exports included in the repository.
 
 ```sh
 python3 -m venv .venv
@@ -49,6 +38,19 @@ maps. To rebuild spatial outputs and access other genes' expression maps
 locally, retrieve the six source archives according to
 [data provenance and checksums](DATA_PROVENANCE.md). See
 [app setup](APP.md) and [external data sources](TARGET_DATA.md).
+
+## Checkpoint 3 · November 20, 2026
+
+Open the [home page](https://spatial-target-evidence.vercel.app/),
+[target explorer](https://spatial-target-evidence.vercel.app/?view=explorer),
+[project guide](https://spatial-target-evidence.vercel.app/?view=guide), or
+[galectin-3 predictions](https://spatial-target-evidence.vercel.app/?view=predictions).
+
+The hepatic-fibrosis ranking screens 32,285 features from 17,370 spots across
+six mice, two per time point. Of those features, 4,789 pass mapping and 2,248
+enter the complete ranking. Ranks combine 48 h and 72 h spatial evidence.
+The 24 h annotation provides separate context. Three reviewed targets have
+packaged expression maps and compound evidence.
 
 ### Validated outputs
 
