@@ -27,8 +27,23 @@ student’s own voice. Canvas instructions and the submission receipt require a
 CMU sign-in. The course description includes student participation in demo day,
 an earlier proposal and TA check-in, and the December 3 assessment.
 
-## Website demo preview
+## Earlier website demo preview
 
 The silent preview runs at 1.5× the original speed and lasts 2:05. The MP4
-contains one video stream and no audio. The existing video links point to
-the shortened preview. The course submission still requires student narration.
+contained one video stream and no audio. The website and README subsequently
+switched to the student's Vimeo recording.
+
+## Final requirements recheck
+
+The Fall 2026 project description and journal setup instructions were reviewed
+against the repository. The public app, GitHub repository, and final evidence
+report returned HTTP 200 without authentication. The frontend built and all 30
+Python tests passed. The GitHub README and deployed guide were checked for the
+same Vimeo link. Vimeo playback, narration, and duration remain unverified.
+The tracked journal has 19 raw exports, 19 readable exports, and 19 numbered
+conversation copies. Historical checkpoint grading, proposal submission or
+requested revision, and TA meeting attendance within the specified window
+cannot be certified from the repository. TA feedback and follow-up are
+documented. Canvas reaches CMU sign-in, so assignment-specific instructions and
+the receipt remain unverified. Demo day is ungraded. The closed assessment is
+scheduled for December 3.

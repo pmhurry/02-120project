@@ -574,3 +574,20 @@ I’ll use the Sites skill to update the project website, then verify that both 
 
 ASSISTANT:
 The README and project guide now point to Vimeo in the local build, and all 30 Python tests passed. The anonymous Vimeo check hit a verification page, so I’ll distinguish publishing the link from confirming that graders can play it.
+
+---
+
+ASSISTANT:
+I published your Vimeo link in both the [GitHub README](https://github.com/pmhurry/02-120project#checkpoint-4-materials) and the [live project guide](https://spatial-target-evidence.vercel.app/?view=guide#checkpoint-four), and verified that both point to your recording. The frontend built successfully, and all 30 Python tests passed.
+
+**Two submission checks remain.** Vimeo showed a verification page during my signed-out check, so I couldn’t confirm playback, narration, or duration. Open the [Vimeo link](https://vimeo.com/1251895021?share=copy&fl=sv&fe=ci) in a signed-out browser and confirm it plays with audio and runs at most five minutes. Canvas requires your CMU sign-in, so the materials still need to be submitted and the receipt verified. [Submission inventory](/Users/praneelhurry/Documents/GitHub/02-120project/SUBMISSION.md)
+
+---
+
+USER:
+Check that everything denoted in the project instructions are complete
+
+---
+
+ASSISTANT:
+I’ll compare the official project instructions with the repository, live site, and submission records, then flag any requirements that still need evidence.
