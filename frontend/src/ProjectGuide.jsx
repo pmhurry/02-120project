@@ -14,13 +14,10 @@ export default function ProjectGuide() {
       <p>The review covers CD74, LGALS3, and CTSS, compares the complete ranking with the spatial-only screen, and proposes a TD139 experiment that measures both early injury and later recovery.</p>
       <p>The frozen galectin-3 model achieved 0.482 pIC50 RMSE versus 0.697 for the training mean on 48 held-out compounds. The model covers one assay, and the shortlist draws on published experiments.</p>
       <p>The offline rebuild reproduced the ranking and all 18 expression maps. The frozen evaluation reproduced its saved outputs, and all 30 Python tests passed.</p>
-      <video className="checkpoint-video" controls preload="metadata"
-        aria-label="Silent Checkpoint 4 demo preview"
-        src="/assets/checkpoint4_demo.mp4"/>
       <div className="source-links">
+        <a href="https://vimeo.com/1251895021?share=copy&amp;fl=sv&amp;fe=ci">Watch the final narrated demonstration on Vimeo</a>
         <a href="/assets/checkpoint4_evidence.html">Read the complete evidence review</a>
         <a href="/assets/checkpoint4_narration.html">Read the demo script</a>
-        <a href="/assets/checkpoint4_demo.mp4" download>Download the demonstration</a>
       </div>
     </section>
 

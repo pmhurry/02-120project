@@ -56,8 +56,7 @@ shortlisting are conditional and did not apply.
 - [x] Assemble submission links against the project description and review the required journals.
 - [x] Keep historical logs intact; do not reconstruct missing work as if recorded contemporaneously.
 
-See the [submission materials and remaining requirements](SUBMISSION.md). The
-current public video is a silent preview.
+See the [submission materials and final Vimeo recording](SUBMISSION.md).
 
 Use November 25 for any recording retry rather than reserving essential video work
 for the deadline.
@@ -88,7 +87,8 @@ reports no reinforcement-learning evaluation.
 ## December 1 — Final deadline
 
 - [x] Audit the project description and recheck available deliverable links.
-- [ ] Replace the silent demo preview with the student-narrated recording.
+- [x] Update the README and project guide source to link to the student’s Vimeo recording.
+- [ ] Verify signed-out playback, duration, and narration on Vimeo.
 - [ ] Submit all course-required materials and verify the submission receipt/status.
 
 **Done means:** the engine, auditable results, gene–compound evidence table,

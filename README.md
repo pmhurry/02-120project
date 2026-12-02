@@ -11,12 +11,11 @@ ranked hypotheses for experimental follow-up.
 ## Checkpoint 4 materials
 
 The Checkpoint 4 materials are the [final evidence review](FINAL_EVIDENCE.md),
-[silent demo preview](results/checkpoint4_demo.mp4),
-[narration transcript](DEMO_NARRATION.md), and
+[final narrated demonstration on Vimeo](https://vimeo.com/1251895021?share=copy&fl=sv&fe=ci),
+[demo script](DEMO_NARRATION.md), and
 [submission link inventory](SUBMISSION.md). The
 [Vercel project guide](https://spatial-target-evidence.vercel.app/?view=guide#checkpoint-four)
-collects the report, video, and narration. The course submission requires a
-replacement screen recording narrated in the student’s own voice.
+links to the report, video, and demo script.
 
 ## Checkpoint 3 · November 20, 2026
 

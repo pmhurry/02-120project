@@ -80,3 +80,85 @@ Delete the voiceover from the video on the website and make the demo quicker in 
 
 ASSISTANT:
 I’ll remove the audio track and shorten the website video, then verify the published version. The course still requires a separate submission-ready recording in your own voice.
+
+---
+
+ASSISTANT:
+The new file is 2:05, down from 3:07, and contains no audio track. The production deployment is building now.
+
+---
+
+ASSISTANT:
+The [website demo](https://spatial-target-evidence.vercel.app/?view=guide#checkpoint-four) is now **2:05**, down from 3:07. I removed the audio track and verified that the live site serves the shortened, silent video.
+
+---
+
+USER:
+Give me ideas on how I should structure my demo video
+
+---
+
+ASSISTANT:
+I’ll use the project’s existing narration and results to put together a short recording outline.
+
+---
+
+ASSISTANT:
+I’d aim for **about 3 minutes** and use Galectin-3 as the example throughout. Start in the explorer so viewers see the program answering your question right away.
+
+| Time | Show on screen | What to say |
+|---|---|---|
+| **0:00–0:20** | Open the ranked target explorer. | “After acetaminophen-induced liver injury, which genes are worth following up, and what can existing compound experiments tell us?” |
+| **0:20–1:00** | Select **LGALS3** at rank #2 and switch between two mouse maps. | Explain that LGALS3 had higher expression in the annotated regions in all four mice at 48 and 72 hours. Briefly explain that the rank also uses tractability and disease association. |
+| **1:00–1:40** | Open the **TD139** compound evidence. | Explain that Gal-3 loss reduced later injury in an acetaminophen mouse study, while TD139 binds Gal-3 and also Gal-1. The open question is whether giving TD139 after injury improves recovery. |
+| **1:40–2:30** | Open the **Predictions** plot and point to the baseline comparison. | “On 48 compounds with held-out scaffolds, the model’s error was **0.482 pIC50** versus **0.697** for the training-mean baseline. That tells us how well it predicted measurements from one Gal-3 assay. Liver recovery is a separate outcome we’d need to measure.” |
+| **2:30–3:00** | Return to the evidence review and show the proposed follow-up. | Explain how you’d compare TD139 with a vehicle control and measure both early injury and later repair. Close with what the app helped you decide: Gal-3 is worth following up, and the evidence tells you what to test next. |
+
+Record the clicks and narration together in your own voice. The [existing narration script](/Users/praneelhurry/Documents/GitHub/02-120project/DEMO_NARRATION.md) has more detail if you want to adapt individual lines.
+
+---
+
+USER:
+Give me an explanation of the whole project again so I don't forget anything during the video demo
+
+---
+
+ASSISTANT:
+I’ll pull the project’s methods and results into a walkthrough you can keep beside you while recording.
+
+---
+
+ASSISTANT:
+Your project asks **which genes are worth testing after acetaminophen-induced liver injury, and what existing compound experiments tell us about how to test them.** The app takes you from mouse tissue maps to a ranked list of human targets, then lets you inspect the evidence behind a specific gene and compound.
+
+## 1. Start in the explorer and show where the data come from
+
+You used spatial RNA measurements from **six mice**, two each at 24, 48, and 72 hours. Each spot has a barcode that links its gene counts to its location and tissue annotation. You matched spots by barcode and normalized the counts so differences in total RNA captured per spot would have less influence.
+
+Then, for each gene, you compared expression **inside versus outside the annotated region within each mouse**. The mice are the biological replicates. The 48- and 72-hour comparisons drive the ranking. The 24-hour necrotic-region map provides separate context.
+
+## 2. Explain what makes a gene rank highly
+
+The complete ranking requires a high-confidence mouse-to-human gene match. It then combines **60% spatial evidence, 25% tractability** (how feasible it is to act on the protein), and **15% association with hepatic fibrosis**.
+
+The clearest way to show why those choices matter is to switch to the spatial-only ranking. **The two top tens share zero genes.** The complete ranking reflects both what the mice showed and which targets are mapped and already studied. That’s a trade-off worth showing on screen.
+
+## 3. Walk through Galectin-3 and TD139
+
+Open **LGALS3**, the gene that encodes galectin-3. It ranks **#2**, and its expression was higher in the annotated region in all four mice at 48 and 72 hours. Published studies found that removing Gal-3 genetically reduced later acetaminophen injury and changed macrophage activity during repair. That made it worth following up.
+
+Then open **TD139**. It binds human Gal-3, but it also binds Gal-1. A study in a different liver injury context found a rise in ALT, a marker of liver injury. The question you’d test is **whether giving TD139 after acetaminophen injury helps recovery**. The shortlist also reviews CD74 and CTSS, but one example is enough for the demo.
+
+## 4. Show how you checked the activity model
+
+Open **Predictions** and point to the measured-versus-predicted plot. You trained a Random Forest on chemical structures to predict **pIC50 in one human Gal-3 assay**. That assay had comparable measurements for **322 distinct compounds**. You kept related core structures together when splitting the data so the final test could evaluate compounds with scaffolds held out from training.
+
+On **48 test compounds**, the model’s RMSE was **0.482 pIC50**, compared with **0.697** for a baseline that always predicts the training average. That shows improvement on this assay. Coverage of unfamiliar chemistry was limited, so the shortlist draws on published experiments. Whether a compound improves liver recovery remains an experimental question.
+
+## 5. End with what you’d test next
+
+You’d test **TD139 after injury** in mouse liver tissue, compare it with an injured vehicle control, and check that it engages Gal-3 while monitoring Gal-1. You’d measure **early injury and cell survival**, then **later repair and liver function**. A compound could reduce early damage and still slow recovery, so both stages matter.
+
+**Keep this beside you while recording:** Question → mouse maps → ranking → Gal-3 and TD139 → held-out results → next experiment.
+
+[Open the explorer](https://spatial-target-evidence.vercel.app/?view=explorer) · [Open the predictions](https://spatial-target-evidence.vercel.app/?view=predictions) · [Full narration script](/Users/praneelhurry/Documents/GitHub/02-120project/DEMO_NARRATION.md)
